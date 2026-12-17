@@ -2639,9 +2639,9 @@ strip-ansi@^6.0.1:
     ansi-regex "^5.0.1"
 
 stripe@^23.0.0:
-  version "23.1.0"
-  resolved "https://registry.yarnpkg.com/stripe/-/stripe-23.1.0.tgz#c5707da5407f6ab85080fed6a5a5176fc6c5bb5e"
-  integrity sha512-fVUfMSfTPoukfoV//MUKAx2+YxyKmYaYtnAL9VkfnHfaPNQylFdWZMD+zgUFerI8rjbaiER8Vzj2XEUQ2AhAsQ==
+  version "23.4.0"
+  resolved "https://registry.yarnpkg.com/stripe/-/stripe-23.4.0.tgz#43097e9403be0a65284a132cb4dba454df89857a"
+  integrity sha512-9TCSxe0M1pQheiq1CwF0at7AOLZn3FWQma5KOk3k239jNZRMbknTsMeNPQO2xCxXEzDAoYn9LNznScfroZq91A==
 
 styled-jsx@5.1.0:
   version "5.1.0"
